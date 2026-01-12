@@ -467,7 +467,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Authors
 
-- **Your Name** - [GitHub](https://github.com/yourusername)
+- Mahesh Bekkam
+🔗 https://github.com/Maahivarma
 
 ## 🙏 Acknowledgments
 
@@ -478,7 +479,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-For support, email your-email@example.com or open an issue in the repository.
+For support, email on maheshbekkam29@gmail.com or open an issue in the repository.
 
 ## 🔗 Links
 
